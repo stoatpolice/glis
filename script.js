@@ -118,7 +118,7 @@ function initActiveModalData(clickedElement = null) {
 
     return {
       rawSrc: matches ? matches[1] : '',
-      src: img ? img.src : (matches ? matches[1] : ''),
+      src: (matches && matches[1]) ? matches[1] : (img ? img.src : ''),
       title: matches ? matches[2] : (img ? img.alt : 'Untitled')
     };
   });
